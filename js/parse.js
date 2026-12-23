@@ -1,11 +1,11 @@
+import { ROSTER } from './roster.js';
+
 // Liest den Wikitext des Wikipedia-Artikels "2027 PDC World Darts Championship"
 // und macht daraus ein sauberes Datenmodell: Spieler, Spielplan, Turnierbaum, Statistik.
 
 const ROUND_KEYS = { '1': 1, '2': 2, '3': 3, '4': 4, QF: 5, SF: 6, F: 7 };
 const MONTHS = { January: 0, February: 1, March: 2, April: 3, May: 4, June: 5, July: 6, August: 7, September: 8, October: 9, November: 10, December: 11 };
 
-// Spieler, die in der Liste nur als {{PDCFlag|Name}} ohne Ländercode auftauchen
-const COUNTRY_FALLBACK = { 'Mario Vandenbogaerde': 'BEL', 'Jurjen van der Velde': 'NED' };
 
 const clean = s => (s || '')
   .replace(/<ref[^>]*\/>/g, '')
@@ -70,12 +70,15 @@ function parseQualifiers(wt) {
     let link, code;
     if (m) { link = parseLink(m[1]); code = m[2]; }
     else {
-      m = /\{\{PDCFlag\|([^|}]+)\}\}/.exec(line);
-      if (!m) return;
-      link = { title: null, name: m[1].trim() };
-      code = COUNTRY_FALLBACK[link.name] || '';
+      const f = parsePDCFlag(line);
+      if (!f) return;
+      link = { title: null, name: f.name };
+      code = '';
     }
     rank++;
+    const base = ROSTER[link.name] || [];
+    code = code || base[0] || '';
+    link.title = link.title || base[1] || null;
     const out = /\(first round\)|\(second round\)|\(third round\)|\(fourth round\)|\(quarter-finals?\)|\(semi-finals?\)|\(runner-up\)/.exec(line);
     players[link.name] = {
       name: link.name,

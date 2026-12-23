@@ -1,5 +1,5 @@
 // Wiederverwendbare Bausteine: Spielkarten, Namen, Wahrscheinlichkeits-Balken.
-import { esc, flag, avatar, surname, fmtTime, pct, num, store } from './ui.js';
+import { esc, flag, avatar, photo, surname, fmtTime, num, store } from './ui.js';
 import { ROUND_NAMES, ROUND_SHORT, matchState } from './data.js';
 import { predict } from './model.js';
 
@@ -22,7 +22,7 @@ export function sideLabel(m, side) {
 export function playerName(T, name, { link = true, seed = true, short = false } = {}) {
   const p = T.players[name];
   if (!p) return `<span class="pn tbd">${esc(name)}</span>`;
-  const sd = seed && p.seed ? `<sup class="seed">${p.seed}</sup>` : '';
+  const sd = seed && p.seed ? `<span class="seed">${p.seed}</span>` : '';
   const fav = store.favs.has(name) ? '<i class="star-mini" aria-label="Favorit">★</i>' : '';
   const txt = esc(short ? surname(name) : name);
   const inner = `${flag(p.country)}<span class="nm">${txt}</span>${sd}${fav}`;
@@ -44,67 +44,91 @@ export function scoreOf(S, m) {
   return null;
 }
 
-const badge = (st, m) => ({
-  live: '<span class="badge live"><i></i>LIVE</span>',
-  done: '<span class="badge done">Ende</span>',
-  pending: '<span class="badge">Ergebnis folgt</span>',
-  upcoming: `<span class="badge time">${fmtTime(m.est)}</span>`,
+// Sieger (1/2), auch wenn Wikipedia noch hinterherhinkt
+export const winnerOf = (S, m) => m.winner || (S.live[m.no]?.status === 'finished' ? S.live[m.no].winnerCode : null);
+
+export const liveBadge = '<span class="lv"><i></i>Live</span>';
+const when = (st, m) => ({
+  live: liveBadge,
+  done: '<span class="when">Ende</span>',
+  pending: '<span class="when">folgt</span>',
+  upcoming: `<span class="when time">${fmtTime(m.est)}</span>`,
 }[st]);
 
-// Kompakte Zeile (Spielplan)
-export function matchRow(S, m, i = 0) {
-  const T = S.T, st = stateOf(S, m), sc = scoreOf(S, m);
-  const w = m.winner;
-  const side = n => {
-    const name = n === 1 ? m.p1 : m.p2;
-    const p = T.players[name];
-    const avg = n === 1 ? m.avg1 : m.avg2;
-    const cls = w ? (w === n ? 'win' : 'lose') : '';
-    return `<div class="side ${cls}">
-      ${avatar(p, 'sm')}
-      <span class="who">${name ? playerName(T, name, { link: false }) : `<span class="pn tbd">${esc(sideLabel(m, n))}</span>`}
-      ${avg ? `<small class="avg">Ø ${num(avg)}</small>` : ''}</span>
-      <b class="sc">${sc ? sc.sets[n - 1] : ''}</b>
-    </div>`;
-  };
-  const de = isDE(T, m) ? ' de' : '', fav = isFav(m) ? ' fav' : '';
-  return `<a class="mrow rise ${st}${de}${fav}" href="#/spiel/${m.no}" style="--i:${i}">
-    <div class="mmeta"><span class="rnd">${ROUND_SHORT[m.k]}</span>${badge(st, m)}</div>
-    <div class="msides">${side(1)}${side(2)}</div>
-    ${st === 'live' && sc?.legs ? `<div class="legs">Legs ${sc.legs[0]}:${sc.legs[1]}</div>` : ''}
-  </a>`;
+// Merkt sich Spielstände, damit nur eine echte Änderung animiert wird
+const seen = new Map();
+function changed(key, val) {
+  const old = seen.get(key);
+  seen.set(key, val);
+  return old !== undefined && old !== val;
 }
 
-// Große Karte (Startseite)
-export function matchCard(S, m, i = 0) {
-  const T = S.T, st = stateOf(S, m), sc = scoreOf(S, m);
+// Zeile in einer Spielliste
+export function matchRow(S, m, i = 0, { round = false } = {}) {
+  const T = S.T, st = stateOf(S, m), sc = scoreOf(S, m), w = winnerOf(S, m);
+  const side = n => {
+    const name = n === 1 ? m.p1 : m.p2, avg = n === 1 ? m.avg1 : m.avg2;
+    const hit = sc && changed(`r${m.no}-${n}`, sc.sets[n - 1]) ? 'hit' : '';
+    return `<span class="side ${w ? (w === n ? 'win' : 'lose') : ''}">
+      ${avatar(T.players[name], 'sm')}
+      ${name ? playerName(T, name, { link: false }) : `<span class="pn tbd">${esc(sideLabel(m, n))}</span>`}
+      <small>${avg ? num(avg) : ''}</small>
+      ${st === 'live' && sc?.legs ? `<em>${sc.legs[n - 1]}</em>` : ''}
+      <b class="${hit}">${sc ? sc.sets[n - 1] : ''}</b></span>`;
+  };
+  return `<a class="row rise ${st}" href="#/spiel/${m.no}" style="--i:${i}">
+    <span class="meta">${when(st, m)}${round ? `<small>${ROUND_SHORT[m.k]}</small>` : ''}</span>
+    <span class="sides">${side(1)}${side(2)}</span></a>`;
+}
+
+export const matchList = (S, ms, opt) => `<div class="list">${ms.map((m, i) => matchRow(S, m, i, opt)).join('')}</div>`;
+
+// Plakat: zwei große Fotos, dazwischen Spielstand oder Uhrzeit
+export function poster(S, m, { link = true, top = '', extra = '' } = {}) {
+  const T = S.T, st = stateOf(S, m), sc = scoreOf(S, m), w = winnerOf(S, m);
   const p1 = T.players[m.p1], p2 = T.players[m.p2];
   let pr = null;
-  if (p1 && p2 && st !== 'done') pr = predict(p1, p2, m.k, sc && st === 'live' ? { sets: sc.sets, legs: sc.legs } : null);
-  const chance = pr ? (pr.liveWin ?? pr.win) : null;
-  const side = (n, p) => `<div class="cside ${m.winner ? (m.winner === n ? 'win' : 'lose') : ''}">
-      ${avatar(p, 'lg')}
-      <div class="cname">${p ? playerName(T, p.name, { link: false }) : `<span class="pn tbd">${esc(sideLabel(m, n))}</span>`}</div>
-    </div>`;
-  return `<a class="mcard rise ${st}" href="#/spiel/${m.no}" style="--i:${i}">
-    <div class="ctop"><span>${ROUND_NAMES[m.k]}</span>${badge(st, m)}</div>
-    <div class="cbody">
-      ${side(1, p1)}
-      <div class="cscore">${sc ? `<b class="bump">${sc.sets[0]}</b><i>:</i><b class="bump">${sc.sets[1]}</b>` : '<span class="vs">VS</span>'}
-        ${st === 'live' && sc?.legs ? `<small>Legs ${sc.legs[0]}:${sc.legs[1]}</small>` : ''}
+  if (p1 && p2 && st !== 'done' && st !== 'pending') pr = predict(p1, p2, m.k, sc && st === 'live' ? { sets: sc.sets, legs: sc.legs } : null);
+  const name = (n, p) => {
+    const sur = p ? surname(p.name) : sideLabel(m, n), avg = n === 1 ? m.avg1 : m.avg2;
+    return `<${p && !link ? `a href="#/spieler/${p.slug}"` : 'div'} class="pname ${w ? (w === n ? 'win' : 'lose') : ''}">
+      <small>${p ? `${flag(p.country)} ${esc(p.name.slice(0, p.name.length - sur.length).trim())}` : 'Noch offen'}</small>
+      <b class="${sur.length > 11 ? 'long' : ''}">${esc(sur)}</b>
+      ${avg ? `<span>Average ${num(avg)}</span>` : p ? `<span>${p.seed ? `Setzplatz ${p.seed}` : 'ungesetzt'}</span>` : ''}
+    </${p && !link ? 'a' : 'div'}>`;
+  };
+  const digit = n => `<b class="${changed(`p${m.no}-${n}`, sc.sets[n - 1]) ? 'hit' : ''}">${sc.sets[n - 1]}</b>`;
+  const mid = sc ? `<div class="big">${digit(1)}<i>:</i>${digit(2)}</div>${st === 'live' && sc.legs ? `<span>Legs ${sc.legs[0]}:${sc.legs[1]}</span>` : ''}`
+    : st === 'live' ? '<div class="big sm">läuft</div>'
+    : st === 'pending' ? '<div class="big sm">folgt</div>'
+    : `<div class="big sm">${fmtTime(m.est)}</div><span>ungefähr</span>`;
+  return `<section class="poster ${st}">
+    <div class="pics">${photo(p1, { big: true, cls: 'l' })}${photo(p2, { big: true, cls: 'r' })}</div>
+    <div class="wrap pin">
+      <div class="ptop">${top}</div>
+      <div class="pbot">
+        <div class="score">${mid}</div>
+        <div class="names">${name(1, p1)}${name(2, p2)}</div>
+        ${pr && link ? probBar(pr.liveWin ?? pr.win, pr.liveWin != null ? 'Siegchance nach aktuellem Stand' : 'Siegchance laut Modell', p1, p2) : ''}
+        ${extra}
       </div>
-      ${side(2, p2)}
     </div>
-    ${chance != null ? probBar(chance, st === 'live' ? 'Live-Siegchance' : 'Siegchance laut Modell', p1, p2) : ''}
-  </a>`;
+    ${link ? `<a class="cover" href="#/spiel/${m.no}" aria-label="Details zu diesem Spiel"></a>` : ''}
+  </section>`;
+}
+
+// Foto-Kachel eines Spielers
+export function playerTile(p, sub, i = 0) {
+  return `<a class="tile rise ${p.out ? 'out' : ''}" style="--i:${Math.min(i, 16)}" href="#/spieler/${p.slug}">
+    ${photo(p)}
+    ${p.seed ? `<span class="tseed">${p.seed}</span>` : ''}${store.favs.has(p.name) ? '<span class="tfav" aria-label="Favorit">★</span>' : ''}
+    <span class="tcap"><b>${flag(p.country)}${esc(surname(p.name))}</b><small>${esc(sub)}</small></span></a>`;
 }
 
 export function probBar(p, label, p1, p2) {
   const a = Math.round(p * 100);
   return `<div class="prob">
-    <div class="plabel"><span>${p1 ? esc(surname(p1.name)) : ''} <b>${a} %</b></span><small>${esc(label)}</small><span><b>${100 - a} %</b> ${p2 ? esc(surname(p2.name)) : ''}</span></div>
-    <div class="pbar"><i style="--w:${a}%"></i></div>
+    <div class="plabel"><b>${a} %</b><small>${esc(label)}</small><b>${100 - a} %</b></div>
+    <div class="pbar" role="img" aria-label="${p1 ? esc(surname(p1.name)) : ''} ${a} %, ${p2 ? esc(surname(p2.name)) : ''} ${100 - a} %"><i style="--w:${a}%"></i></div>
   </div>`;
 }
-
-export const pctTxt = pct;

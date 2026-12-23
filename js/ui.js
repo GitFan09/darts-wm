@@ -27,11 +27,22 @@ export const surname = n => {
   return i > 0 ? parts.slice(i).join(' ') : parts.slice(-1)[0];
 };
 
+// Farbton für Spieler ohne Foto, aus den Farben der Scheibe
+const TONES = ['#8f2430', '#1d6b4a', '#7a5a2e', '#2b5d6b', '#5c3350', '#3f6a2c'];
+export const tone = p => TONES[[...p.name].reduce((a, c) => a + c.charCodeAt(0), 0) % TONES.length];
+
 export function avatar(p, size = 'md') {
-  if (!p) return `<span class="ava ava-${size} ava-empty">?</span>`;
-  const hue = [...p.name].reduce((a, c) => a + c.charCodeAt(0), 0) % 360;
+  if (!p) return `<span class="ava ava-${size} ava-empty"></span>`;
   const img = p.img ? `<img src="${esc(p.img)}" alt="" loading="lazy" onerror="this.remove()">` : '';
-  return `<span class="ava ava-${size}" style="--h:${hue}"><b>${esc(initials(p.name))}</b>${img}</span>`;
+  return `<span class="ava ava-${size}" style="--tone:${tone(p)}"><b>${esc(initials(p.name))}</b>${img}</span>`;
+}
+
+// Großes Foto (Plakat, Profil, Kachel); fällt bei Fehlern auf die kleinere Variante zurück
+export function photo(p, { big = false, cls = '' } = {}) {
+  if (!p) return `<span class="photo none ${cls}"></span>`;
+  const src = big && p.big ? p.big : p.img;
+  const fb = big && p.big ? `if(this.dataset.f)this.remove();else{this.dataset.f=1;this.src='${esc(p.img)}'}` : 'this.remove()';
+  return `<span class="photo ${cls}" style="--tone:${tone(p)}"><b>${esc(initials(p.name))}</b>${src ? `<img src="${esc(src)}" alt="Foto von ${esc(p.name)}" ${big ? '' : 'loading="lazy"'} onerror="${fb}">` : ''}</span>`;
 }
 
 const TZ = 'Europe/Berlin';
@@ -75,9 +86,10 @@ export function toast(msg) {
 
 // Zahl hochzählen lassen
 export function countUp(root = document) {
+  const still = document.body.classList.contains('soft') || matchMedia('(prefers-reduced-motion: reduce)').matches;
   root.querySelectorAll('[data-count]').forEach(el => {
     const to = parseFloat(el.dataset.count), dec = +(el.dataset.dec || 0), suf = el.dataset.suf || '';
-    if (matchMedia('(prefers-reduced-motion: reduce)').matches) { el.textContent = to.toFixed(dec).replace('.', ',') + suf; return; }
+    if (still) { el.textContent = to.toFixed(dec).replace('.', ',') + suf; return; }
     const t0 = performance.now(), dur = 900;
     const step = t => {
       const k = Math.min(1, (t - t0) / dur), e = 1 - (1 - k) ** 3;

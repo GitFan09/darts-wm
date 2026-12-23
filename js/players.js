@@ -1,6 +1,6 @@
 // Fotos, Steckbrief und Kurzbiografie der Spieler aus Wikipedia/Wikimedia Commons.
 const EN = 'https://en.wikipedia.org/w/api.php';
-const CACHE_KEY = 'dwm.img.v1';
+const CACHE_KEY = 'dwm.img.v2';
 const TTL = 3 * 864e5;
 
 let imgCache = {};
@@ -17,7 +17,7 @@ export async function loadImages(players) {
   for (let i = 0; i < titles.length; i += 50) {
     const chunk = titles.slice(i, i + 50);
     try {
-      const r = await fetch(q({ action: 'query', prop: 'pageimages|langlinks', titles: chunk.join('|'), pithumbsize: 400, pilimit: 50, lllang: 'de', lllimit: 500, redirects: 1 }));
+      const r = await fetch(q({ action: 'query', prop: 'pageimages|langlinks', titles: chunk.join('|'), piprop: 'thumbnail|name|original', pithumbsize: 500, pilimit: 50, lllang: 'de', lllimit: 500, redirects: 1 }));
       const j = await r.json();
       const back = {};
       (j.query.normalized || []).forEach(n => (back[n.to] = n.from));
@@ -26,6 +26,8 @@ export async function loadImages(players) {
         const key = back[pg.title] || pg.title;
         imgCache[key] = {
           img: pg.thumbnail?.source || null,
+          // sehr große Variante nur, wenn das Original groß genug ist
+          big: pg.original?.width > 960 && pg.thumbnail ? pg.thumbnail.source.replace(/\/\d+px-/, '/960px-') : null,
           file: pg.pageimage || null,
           de: pg.langlinks?.[0]?.title || null,
           en: pg.title,
@@ -35,7 +37,7 @@ export async function loadImages(players) {
     } catch (e) { /* Bilder sind optional */ }
   }
   try { localStorage.setItem(CACHE_KEY, JSON.stringify({ t: Date.now(), d: imgCache })); } catch (e) { /* voll */ }
-  for (const p of players) if (p.wiki && imgCache[p.wiki]) Object.assign(p, { img: imgCache[p.wiki].img, imgFile: imgCache[p.wiki].file, deWiki: imgCache[p.wiki].de, enWiki: imgCache[p.wiki].en });
+  for (const p of players) if (p.wiki && imgCache[p.wiki]) Object.assign(p, { img: imgCache[p.wiki].img, big: imgCache[p.wiki].big, imgFile: imgCache[p.wiki].file, deWiki: imgCache[p.wiki].de, enWiki: imgCache[p.wiki].en });
 }
 
 // ---------- Infobox ----------

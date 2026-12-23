@@ -1,11 +1,12 @@
 import { esc, flag, surname } from '../ui.js';
 import { ROUND_NAMES, SETS_TO_WIN } from '../data.js';
+import { stateOf } from '../components.js';
 
 const TABS = [[1, 'Viertel 1'], [2, 'Viertel 2'], [3, 'Viertel 3'], [4, 'Viertel 4'], [5, 'Finalrunde']];
 
 function slot(T, name, label, score, win, seed) {
   const p = name && T.players[name];
-  const sd = seed && seed !== 'Q' ? `<sup class="seed">${esc(seed)}</sup>` : seed === 'Q' ? '<sup class="seed q">Q</sup>' : '';
+  const sd = seed && seed !== 'Q' ? `<span class="seed">${esc(seed)}</span>` : '';
   return `<div class="bslot ${win === true ? 'win' : win === false ? 'lose' : ''}" ${p ? `data-p="${esc(p.slug)}"` : ''}>
     ${p ? flag(p.country) : '<span class="flag ph"></span>'}
     <span class="bn">${p ? esc(surname(p.name)) : `<i>${esc(label)}</i>`}${sd}</span>
@@ -26,10 +27,11 @@ function nodeHtml(S, k, j) {
   }
   const w = T.winnerOf(k, j);
   const need = SETS_TO_WIN[k];
+  const st = m ? stateOf(S, m) : '';
   const res = x => (w ? w === x : undefined);
   const inner = slot(T, a, lab(c0), sa, a ? res(a) : undefined, nd.seedA) + slot(T, b, lab(c1), sb, b ? res(b) : undefined, nd.seedB);
   const tag = m ? `href="#/spiel/${m.no}"` : '';
-  return `<a class="bnode ${w ? 'done' : ''}" ${tag} title="First to ${need}">${inner}</a>`;
+  return `<div class="bw"><a class="bnode ${st === 'live' ? 'live' : ''}" ${tag} title="Best of ${need * 2 - 1} Sätze">${inner}</a></div>`;
 }
 
 export function render(S, q) {
@@ -53,12 +55,12 @@ export function render(S, q) {
   }
   const champ = S.T.champion ? S.T.players[S.T.champion] : null;
   return `<div class="wrap page">
-    <h1 class="ptitle">Turnierbaum</h1>
+    <h1>Turnierbaum</h1>
     <div class="tabs" role="tablist">${TABS.map(([n, l]) => `<a role="tab" href="#/baum/${n}" class="${n === quarter ? 'on' : ''}">${l}</a>`).join('')}</div>
-    <p class="note small">Tippe auf einen Spieler, um seinen Weg hervorzuheben. Tippe auf ein Spiel für alle Details.</p>
+    <p class="note small">Tippe auf einen Spieler, um seinen Weg zu sehen. Noch ein Tipp öffnet das Spiel.</p>
     <div class="bracket-scroll"><div class="bracket q${quarter}">
       ${cols.map(([k, nodes]) => `<div class="bcol"><h3>${ROUND_NAMES[k]}</h3><div class="bnodes">${nodes.join('')}</div></div>`).join('')}
-      ${quarter === 5 ? `<div class="bcol champ"><h3>Weltmeister</h3><div class="bnodes"><div class="trophy">${champ ? esc(champ.name) : '🏆'}</div></div></div>` : ''}
+      ${quarter === 5 ? `<div class="bcol champ"><h3>Weltmeister</h3><div class="bnodes"><div class="trophy">${champ ? esc(champ.name) : 'Am 3. Januar wissen wir es'}</div></div></div>` : ''}
     </div></div>
   </div>`;
 }

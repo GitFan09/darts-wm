@@ -129,6 +129,14 @@ document.addEventListener('visibilitychange', async () => {
 
 addEventListener('hashchange', () => render());
 
+// Beim Antippen eines Spielers wandert dessen Foto sanft ins Profil
+document.addEventListener('click', e => {
+  const src = e.target.closest('a[href^="#/spieler/"]')?.querySelector('.photo, .ava');
+  if (!src) return;
+  document.querySelectorAll('.photo, .ava').forEach(x => { x.style.viewTransitionName = 'none'; });
+  src.style.viewTransitionName = 'player-photo';
+}, true);
+
 // Favoriten-Sterne und Tipps überall per Klick
 document.addEventListener('click', e => {
   const r = e.target.closest('[data-refresh]');

@@ -1,5 +1,6 @@
-import { esc, flag, avatar, countryName, store, num } from '../ui.js';
-import { ROUND_SHORT } from '../data.js';
+import { esc, flag, countryName, store, num } from '../ui.js';
+import { ROUND_NAMES } from '../data.js';
+import { playerTile } from '../components.js';
 import { strength } from '../model.js';
 
 const FILTERS = [['in', 'Noch dabei'], ['all', 'Alle 128'], ['seed', 'Gesetzt'], ['GER', 'Deutschland'], ['fav', '★ Favoriten']];
@@ -23,30 +24,26 @@ function list(S) {
   }[state.sort];
   ps.sort(by);
   if (!ps.length) return `<div class="empty"><h2>Niemand gefunden</h2><p>${state.f === 'fav' ? 'Markiere Spieler mit ★, dann erscheinen sie hier.' : 'Probier einen anderen Suchbegriff.'}</p></div>`;
-  return `<div class="pgrid">${ps.map((p, i) => {
+  return `<div class="tiles">${ps.map((p, i) => {
     const last = p.matches[p.matches.length - 1];
-    const st = p.out ? `raus · ${ROUND_SHORT[last?.k] || 'R1'}` : 'noch dabei';
-    return `<a class="pcard rise ${p.out ? 'out' : ''}" style="--i:${Math.min(i, 24)}" href="#/spieler/${p.slug}">
-      <div class="pimg">${avatar(p, 'xl')}${p.seed ? `<span class="pseed">${p.seed}</span>` : ''}${store.favs.has(p.name) ? '<span class="pfav">★</span>' : ''}</div>
-      <div class="pinfo"><b>${esc(p.name)}</b><span>${flag(p.country)} ${esc(countryName(p.country))}</span>
-      <small><em class="${p.out ? 'o' : 'i'}">${st}</em>${p.tAvg ? ` · Ø ${num(p.tAvg)}` : ''}</small></div></a>`;
+    return playerTile(p, p.out ? `raus in ${ROUND_NAMES[last?.k] || 'Runde 1'}` : p.tAvg ? `Average ${num(p.tAvg)}` : 'noch dabei', i);
   }).join('')}</div>`;
 }
 
 export function render(S) {
   return `<div class="wrap page">
-    <h1 class="ptitle">Spieler</h1>
+    <h1>Spieler</h1>
     <div class="ptools">
-      <input type="search" id="pq" placeholder="Name oder Land suchen …" value="${esc(state.q)}" autocomplete="off">
+      <input type="search" id="pq" placeholder="Suchen" value="${esc(state.q)}" autocomplete="off">
       <select id="psort" aria-label="Sortierung">
         <option value="seed" ${state.sort === 'seed' ? 'selected' : ''}>Nach Setzliste</option>
         <option value="form" ${state.sort === 'form' ? 'selected' : ''}>Nach WM-Average</option>
         <option value="name" ${state.sort === 'name' ? 'selected' : ''}>Nach Name</option>
       </select>
     </div>
-    <div class="filters wrapf" role="group">${FILTERS.map(([k, l]) => `<button data-pf="${k}" aria-pressed="${state.f === k}">${k === 'GER' ? flag('GER') + ' ' : ''}${l}</button>`).join('')}</div>
+    <div class="filters scroll" role="group" aria-label="Filter">${FILTERS.map(([k, l]) => `<button data-pf="${k}" aria-pressed="${state.f === k}">${k === 'GER' ? flag('GER') + ' ' : ''}${l}</button>`).join('')}</div>
     <div id="plist">${list(S)}</div>
-    <p class="note small">Fotos: Wikimedia Commons (frei lizenziert). Wer dort kein Foto hat, bekommt seine Initialen.</p>
+    <p class="note small">Fotos: Wikimedia Commons. Wer dort kein Foto hat, bekommt seine Initialen.</p>
   </div>`;
 }
 
