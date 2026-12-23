@@ -13,13 +13,16 @@ function slot(T, name, label, score, win, seed) {
     <b>${score ?? ''}</b></div>`;
 }
 
-function nodeHtml(S, k, j) {
+// Woher der noch offene Platz besetzt wird
+const from = (k, j, side) => k === 7 ? `Sieger Halbfinale ${side + 1}` : k === 6 ? `Sieger Viertel ${2 * j - 1 + side}` : 'offen';
+
+function nodeHtml(S, k, j, named = false) {
   const T = S.T;
   const m = T.byNode[`${k}-${j}`];
   const nd = T.bracket[k]?.[j] || {};
   const c0 = T.sideCandidates(k, j, 0), c1 = T.sideCandidates(k, j, 1);
   const a = c0.length === 1 ? c0[0] : null, b = c1.length === 1 ? c1[0] : null;
-  const lab = c => c.length === 2 ? c.map(surname).join('/') : 'offen';
+  const lab = (c, side) => c.length === 2 ? c.map(surname).join('/') : from(k, j, side);
   let sa = nd.scoreA, sb = nd.scoreB;
   if (m && m.score && a && b) {
     const flip = m.p1 === b;
@@ -29,20 +32,21 @@ function nodeHtml(S, k, j) {
   const need = SETS_TO_WIN[k];
   const st = m ? stateOf(S, m) : '';
   const res = x => (w ? w === x : undefined);
-  const inner = slot(T, a, lab(c0), sa, a ? res(a) : undefined, nd.seedA) + slot(T, b, lab(c1), sb, b ? res(b) : undefined, nd.seedB);
+  const inner = slot(T, a, lab(c0, 0), sa, a ? res(a) : undefined, nd.seedA) + slot(T, b, lab(c1, 1), sb, b ? res(b) : undefined, nd.seedB);
   const tag = m ? `href="#/spiel/${m.no}"` : '';
-  return `<div class="bw"><a class="bnode ${st === 'live' ? 'live' : ''}" ${tag} title="Best of ${need * 2 - 1} Sätze">${inner}</a></div>`;
+  return `<div class="bw">${named ? `<small class="bround">${ROUND_NAMES[k]}</small>` : ''}<a class="bnode ${st === 'live' ? 'live' : ''}" ${tag} title="Best of ${need * 2 - 1} Sätze">${inner}</a></div>`;
 }
 
 export function render(S, q) {
   const quarter = Math.min(5, Math.max(1, +(q || 1)));
   const cols = [];
   if (quarter <= 4) {
-    for (let k = 1; k <= 5; k++) {
-      const per = 16 / 2 ** (k - 1);
-      const from = (quarter - 1) * per + 1;
+    // Das Viertel und danach weiter über Halbfinale und Finale bis zum Titel
+    for (let k = 1; k <= 7; k++) {
+      const per = Math.max(1, 16 / 2 ** (k - 1));
+      const first = k <= 5 ? (quarter - 1) * per + 1 : Math.ceil(quarter / 2 ** (k - 5));
       const nodes = [];
-      for (let j = from; j < from + per; j++) nodes.push(nodeHtml(S, k, j));
+      for (let j = first; j < first + per; j++) nodes.push(nodeHtml(S, k, j, k >= 4));
       cols.push([k, nodes]);
     }
   } else {
@@ -60,7 +64,7 @@ export function render(S, q) {
     <p class="note small">Tippe auf einen Spieler, um seinen Weg zu sehen. Noch ein Tipp öffnet das Spiel.</p>
     <div class="bracket-scroll"><div class="bracket q${quarter}">
       ${cols.map(([k, nodes]) => `<div class="bcol"><h3>${ROUND_NAMES[k]}</h3><div class="bnodes">${nodes.join('')}</div></div>`).join('')}
-      ${quarter === 5 ? `<div class="bcol champ"><h3>Weltmeister</h3><div class="bnodes"><div class="trophy">${champ ? esc(champ.name) : 'Am 3. Januar wissen wir es'}</div></div></div>` : ''}
+      <div class="bcol champ"><h3>Weltmeister</h3><div class="bnodes"><div class="trophy">${champ ? esc(champ.name) : 'Am 3. Januar wissen wir es'}</div></div></div>
     </div></div>
   </div>`;
 }

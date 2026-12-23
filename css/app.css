@@ -80,7 +80,7 @@ body.soft .rise,body.soft u,body.soft .pbar i,body.soft .photo img{animation:non
 .seed{color:var(--mute);font-size:13px;font-weight:500}.star-mini{color:var(--red);font-size:13px}
 .empty{text-align:center;padding:60px 16px;color:var(--mute)}.empty h2{color:var(--ink)}
 .btn{display:inline-block;margin-top:18px;padding:13px 24px;border:0;border-radius:99px;background:var(--ink);color:var(--deep);font-weight:700;text-decoration:none;cursor:pointer}
-.toast{position:fixed;z-index:50;left:50%;bottom:calc(var(--nav) + 24px + env(safe-area-inset-bottom));transform:translate(-50%,16px);opacity:0;padding:12px 20px;border-radius:99px;background:var(--ink);color:var(--deep);font-weight:650;white-space:nowrap;transition:.35s var(--ease)}
+.toast{position:fixed;z-index:50;left:50%;bottom:calc(var(--nav) + 24px + env(safe-area-inset-bottom));transform:translate(-50%,16px);opacity:0;padding:12px 20px;border-radius:99px;background:var(--ink);color:var(--deep);font-weight:650;width:max-content;max-width:calc(100% - 32px);text-align:center;transition:.35s var(--ease)}
 .toast.in{opacity:1;transform:translate(-50%,0)}
 .foot{color:var(--mute);font-size:13.5px;padding:26px 0 34px;background:var(--deep);margin-top:40px}
 
@@ -204,6 +204,8 @@ body.soft .rise,body.soft u,body.soft .pbar i,body.soft .photo img{animation:non
 .bslot{display:grid;grid-template-columns:20px minmax(0,1fr) auto;gap:9px;align-items:center;min-height:34px;padding:4px 12px;font-size:14.5px;transition:background .2s}
 .bn{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-weight:550}.bn i{color:var(--mute);font-weight:400}.bn .seed{margin-left:6px}
 .bslot.win .bn,.bslot b{font-weight:750}.bslot.lose .bn,.bslot.lose b{color:var(--mute);font-weight:400}.bslot.hl{background:var(--ink)}.bslot.hl *{color:var(--deep)!important}
+.bround{position:absolute;left:12px;bottom:calc(50% + 40px);font-size:13px;color:var(--mute)}
+@media(max-width:560px){.tabs{flex-wrap:wrap}}
 .trophy{margin:auto 0;padding:26px 18px;border-radius:20px;background:var(--red);color:#1c0505;font-size:19px;font-weight:700;line-height:1.25;text-align:center}
 
 /* ---------- Spieler ---------- */
