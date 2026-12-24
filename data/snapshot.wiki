@@ -231,10 +231,10 @@ The full list of qualifiers is shown below.<ref name="PDCField"/>
 # {{flagathlete|[[James Wade]]|ENG}} ''(first round)''
 # {{flagathlete|[[Nathan Aspinall]]|ENG}} ''(second round)''
 # '''{{flagathlete|[[Stephen Bunting]]|ENG}}'''
-# '''{{flagathlete|[[Wessel Nijman]]|NED}}'''
+# {{flagathlete|[[Wessel Nijman]]|NED}} ''(second round)''
 # '''{{flagathlete|[[Martin Schindler]]|GER}}'''
 # {{flagathlete|[[Josh Rock]]|NIR}} ''(first round)''
-# '''{{flagathlete|[[Ryan Searle (darts player)|Ryan Searle]]|ENG}}'''
+# {{flagathlete|[[Ryan Searle (darts player)|Ryan Searle]]|ENG}} ''(second round)''
 # {{flagathlete|[[Danny Noppert]]|NED}} ''(second round)''
 # {{flagathlete|[[Chris Dobey]]|ENG}} ''(first round)''
 # '''{{flagathlete|[[Kevin Doets]]|NED}}'''
@@ -242,7 +242,7 @@ The full list of qualifiers is shown below.<ref name="PDCField"/>
 # {{flagathlete|[[Luke Woodhouse]]|ENG}} ''(second round)''
 # '''{{flagathlete|[[Jermaine Wattimena]]|NED}}'''
 # '''{{flagathlete|[[Krzysztof Ratajski]]|POL}}'''
-# '''{{flagathlete|[[Damon Heta]]|AUS}}'''
+# {{flagathlete|[[Damon Heta]]|AUS}} ''(second round)''
 # {{flagathlete|[[Dirk van Duijvenbode]]|NED}} ''(second round)''
 # '''{{flagathlete|[[Rob Cross]]|ENG}}'''
 # {{flagathlete|[[Cameron Menzies]]|SCO}} ''(first round)''
@@ -278,9 +278,9 @@ The full list of qualifiers is shown below.<ref name="PDCField"/>
 # {{flagathlete|[[Mensur Suljović]]|AUT}} ''(second round)''
 # {{flagathlete|[[Tommy Morris]]|ENG}}  ''(first round)''
 # {{flagathlete|[[Rob Owen (darts player)|Rob Owen]]|WAL}} ''(second round)''
-# {{PDCFlag|Gabriel Clemens}} ''(second round)''
+# {{flagathlete|[[Gabriel Clemens]]|GER}} ''(second round)''
 # '''{{flagathlete|[[Max Hopp]]|GER}}'''
-# '''{{flagathlete|[[Keane Barry]]|IRL}}'''
+# {{flagathlete|[[Keane Barry]]|IRL}} ''(second round)''
 # {{flagathlete|[[Bradley Brooks]]|ENG}} ''(second round)''
 # '''{{flagathlete|[[Callan Rydz]]|ENG}}'''
 # {{flagathlete|[[James Hurrell]]|ENG}} ''(first round)''
@@ -292,7 +292,7 @@ The full list of qualifiers is shown below.<ref name="PDCField"/>
 # '''{{flagathlete|[[Scott Williams (darts player)|Scott Williams]]|ENG}}'''
 # '''{{flagathlete|[[Ritchie Edhouse]]|ENG}}'''
 # {{flagathlete|[[Christian Kist]]|NED}} ''(first round)''
-# {{PDCFlag|Mario Vandenbogaerde}} ''(first round)''
+# {{flagathlete|[[Mario Vandenbogaerde]]|BEL}} ''(first round)''
 # {{flagathlete|[[Darryl Pilgrim]]|ENG}} ''(first round)''
 # {{flagathlete|[[Jimmy van Schie]]|NED}} ''(first round)''
 # {{flagathlete|[[Ian White (darts player)|Ian White]]|ENG}} ''(second round)''
@@ -302,7 +302,7 @@ The full list of qualifiers is shown below.<ref name="PDCField"/>
 # '''{{flagathlete|[[Adam Gawlas]]|CZE}}'''
 # {{flagathlete|[[Alexander Merkx]]|NED}} ''(first round)''
 # {{flagathlete|[[Owen Bates]]|ENG}} ''(first round)''
-# {{PDCFlag|Jurjen van der Velde}} ''(first round)''
+# {{flagathlete|[[Jurjen van der Velde]]|NED}} ''(first round)''
 # {{flagathlete|[[Henry Coates]]|ENG}} ''(second round)''
 {{col-3}}
 '''International qualifiers'''
@@ -547,7 +547,7 @@ The tournament is scheduled to be played over 36 sessions across 20 days, from 1
 | '''26''' || {{PDCFlag|Daryl Gurney|avg=88.41|b=1}} || {{dart score|3|0}} || {{PDCFlag|András Borbély|avg= 82.90}} || {{dart score|3|0}} || {{dart score|3|2}} || {{dart score|3|0}} || colspan=2{{n/a}}
 
 |-
-| '''27''' || '{{PDCFlag|Alan Soutar|avg=96.69|b=1}} || {{dart score|3|0}} || {{PDCFlag|Alexander Merkx|avg=89.03}} || {{dart score|3|2}} || {{dart score|3|2}} || {{dart score|3|2}} || colspan=2{{n/a}}
+| '''27''' || {{PDCFlag|Alan Soutar|avg=96.69|b=1}} || {{dart score|3|0}} || {{PDCFlag|Alexander Merkx|avg=89.03}} || {{dart score|3|2}} || {{dart score|3|2}} || {{dart score|3|2}} || colspan=2{{n/a}}
 
 |-
 | '''28''' || {{PDCFlag|Ryan Searle|avg=95.96|b=1}} || {{dart score|3|2}} ||{{PDCFlag|Tom Sykes|avg=100.30}} || {{dart score|3|0}} || {{dart score|3|0}} || {{dart score|2|3}} || {{dart score|0|3}} || {{dart score|6|5}}
@@ -925,13 +925,13 @@ The tournament is scheduled to be played over 36 sessions across 20 days, from 1
 ! width="3%" | Set 4
 ! width="3%" | Set 5
 |-
-| '''93''' || rowspan="4" | 2 || {{PDCFlag|Wessel Nijman|avg=}} ||  || {{PDCFlag|Max Hopp|avg=}} ||  ||  ||  ||  || 
+| '''93''' || rowspan="4" | 2 || {{PDCFlag|Wessel Nijman|avg=91.32}} || {{dart score|0|3}} || {{PDCFlag|Max Hopp|avg=100.64|b=1}} || {{dart score|0|3}} || {{dart score|2|3}} || {{dart score|1|3}} || colspan=2{{n/a}}
 |-
-| '''94''' || {{PDCFlag|Ryan Searle|avg=}} ||  || {{PDCFlag|Cam Crabtree|avg=}} ||  ||  ||  ||  || 
+| '''94''' || {{PDCFlag|Ryan Searle|avg=93.88}} || {{dart score|1|3}} || {{PDCFlag|Cam Crabtree|avg=91.23|b=1}} || {{dart score|0|3}} || {{dart score|3|0}} || {{dart score|2|3}} || {{dart score|1|3}} || {{n/a}}
 |-
-| '''95''' || {{PDCFlag|Michael van Gerwen|avg=}} ||  || {{PDCFlag|Keane Barry|avg=}} ||  ||  ||  ||  || 
+| '''95''' || {{PDCFlag|Michael van Gerwen|avg=97.61|b=1}} || {{dart score|3|1}} || {{PDCFlag|Keane Barry|avg=99.73}} || {{dart score|3|0}} || {{dart score|3|1}} || {{dart score|0|3}} || {{dart score|3|2}} || {{n/a}}
 |-
-| '''96''' || {{PDCFlag|Damon Heta|avg=}} ||  || {{PDCFlag|Dave Chisnall|avg=}} ||  ||  ||  ||  || 
+| '''96''' || {{PDCFlag|Damon Heta|avg=87.98}} || {{dart score|1|3}} || {{PDCFlag|Dave Chisnall|avg=94.96|b=1}} || {{dart score|3|0}} || {{dart score|0|3}} || {{dart score|1|3}} || {{dart score|2|3}} || {{n/a}}
 |}
 {{hidden end}}
 
@@ -951,11 +951,11 @@ The tournament is scheduled to be played over 36 sessions across 20 days, from 1
 ! width="3%" | Set 6
 ! width="3%" | Set 7
 |-
-| '''97''' || rowspan="3" | 3 || style="text-align:center;" |  ||  || style="text-align:center;" |  ||  ||  ||  ||  ||  ||  || 
+| '''97''' || rowspan="3" | 3 || {{PDCFlag|Adam Gawlas|avg=}} ||  || {{PDCFlag|Jermaine Wattimena|avg=}} ||  ||  ||  ||  ||  ||  || 
 |-
-| '''98''' || style="text-align:center;" |  ||  || style="text-align:center;" |  ||  ||  ||  ||  ||  ||  || 
+| '''98''' || {{PDCFlag|Cor Dekker|avg=}} ||  || {{PDCFlag|Kevin Doets|avg=}} ||  ||  ||  ||  ||  ||  || 
 |-
-| '''99''' || style="text-align:center;" |  ||  || style="text-align:center;" |  ||  ||  ||  ||  ||  ||  || 
+| '''99''' || {{PDCFlag|Callan Rydz|avg=}} ||  || {{PDCFlag|Rob Cross|avg=}} ||  ||  ||  ||  ||  ||  || 
 |}
 {| class="wikitable" style="text-align: center;"
 |+ '''Evening session (19:00 [[Greenwich Mean Time|GMT]])'''
@@ -972,11 +972,11 @@ The tournament is scheduled to be played over 36 sessions across 20 days, from 1
 ! width="3%" | Set 6
 ! width="3%" | Set 7
 |-
-| '''100''' || rowspan="3" | 3 || style="text-align:center;" |  ||  || style="text-align:center;" |  ||  ||  ||  ||  ||  ||  || 
+| '''100''' || rowspan="3" | 3 || {{PDCFlag|Martin Schindler|avg=}} ||  || {{PDCFlag|Krzysztof Ratajski|avg=}} ||  ||  ||  ||  ||  ||  || 
 |-
-| '''101''' || style="text-align:center;" |  ||  || style="text-align:center;" |  ||  ||  ||  ||  ||  ||  || 
+| '''101''' || {{PDCFlag|Beau Greaves|avg=}} ||  || {{PDCFlag|Jack Drayton|avg=}} ||  ||  ||  ||  ||  ||  || 
 |-
-| '''102''' || style="text-align:center;" |  ||  || style="text-align:center;" |  ||  ||  ||  ||  ||  ||  || 
+| '''102''' || {{PDCFlag|Luke Littler|avg=}} ||  || {{PDCFlag|Scott Williams|avg=}} ||  ||  ||  ||  ||  ||  || 
 |}
 {{hidden end}}
 
@@ -1972,11 +1972,11 @@ Numbers to the left of a player's name indicate the 32 seeded players for the to
 | RD2-team04 = {{PDCFlag|Ryuta Arihara|avg=88.75}}
 | RD2-score04= 1
 | RD2-seed05 = 14
-| RD2-team05 = {{PDCFlag|Ryan Searle|avg=}}
-| RD2-score05=
+| RD2-team05 = {{PDCFlag|Ryan Searle|avg=93.88}}
+| RD2-score05= 1
 | RD2-seed06 = Q
-| RD2-team06 = {{PDCFlag|Cam Crabtree|avg=}}
-| RD2-score06=
+| RD2-team06 = {{PDCFlag|Cam Crabtree|avg=91.23}}
+| RD2-score06= 3
 | RD2-seed07 = 19
 | RD2-team07 = {{PDCFlag|Luke Woodhouse|avg=93.35}}
 | RD2-score07= 2
@@ -1990,8 +1990,8 @@ Numbers to the left of a player's name indicate the 32 seeded players for the to
 | RD3-seed02 = 30
 | RD3-team02 = {{PDCFlag|Niko Springer|avg=}}
 | RD3-score02=
-| RD3-seed03 =
-| RD3-team03 = {{PDCFlag|flag=ENG|avg=}}
+| RD3-seed03 = Q
+| RD3-team03 = {{PDCFlag|Cam Crabtree|avg=}}
 | RD3-score03=
 | RD3-seed04 = Q
 | RD3-team04 = {{PDCFlag|Man Lok Leung|avg=}}
@@ -2000,7 +2000,7 @@ Numbers to the left of a player's name indicate the 32 seeded players for the to
 | RD4-seed01 =
 | RD4-team01 = {{PDCFlag||avg=}}
 | RD4-score01=
-| RD4-seed02 =
+| RD4-seed02 = Q
 | RD4-team02 = {{PDCFlag||avg=}}
 | RD4-score02=
 }}
@@ -2064,11 +2064,11 @@ Numbers to the left of a player's name indicate the 32 seeded players for the to
 | RD1-score16= 0
 
 | RD2-seed01 = 6
-| RD2-team01 = {{PDCFlag|Michael van Gerwen|avg=}}
-| RD2-score01=
+| RD2-team01 = {{PDCFlag|Michael van Gerwen|avg=97.61}}
+| RD2-score01= 3
 | RD2-seed02 = &nbsp;
-| RD2-team02 = {{PDCFlag|Keane Barry|avg=}}
-| RD2-score02=
+| RD2-team02 = {{PDCFlag|Keane Barry|avg=99.73}}
+| RD2-score02= 1
 | RD2-seed03 = 27
 | RD2-team03 = {{PDCFlag|Ryan Joyce|avg=88.82}}
 | RD2-score03= 3
@@ -2076,29 +2076,29 @@ Numbers to the left of a player's name indicate the 32 seeded players for the to
 | RD2-team04 = {{PDCFlag|Nitin Kumar|avg=78.84}}
 | RD2-score04= 0
 | RD2-seed05 = 11
-| RD2-team05 = {{PDCFlag|Wessel Nijman|avg=}}
-| RD2-score05=
+| RD2-team05 = {{PDCFlag|Wessel Nijman|avg=91.32}}
+| RD2-score05= 0
 | RD2-seed06 =  
-| RD2-team06 = {{PDCFlag|Max Hopp|avg=}}
-| RD2-score06=
+| RD2-team06 = {{PDCFlag|Max Hopp|avg=100.64}}
+| RD2-score06= 3
 | RD2-seed07 = 22
-| RD2-team07 = {{PDCFlag|Damon Heta|avg=}}
-| RD2-score07=
+| RD2-team07 = {{PDCFlag|Damon Heta|avg=87.98}}
+| RD2-score07= 1
 | RD2-seed08 = &nbsp;
-| RD2-team08 = {{PDCFlag|Dave Chisnall|avg=}}
-| RD2-score08=
+| RD2-team08 = {{PDCFlag|Dave Chisnall|avg=94.96}}
+| RD2-score08= 3
 
-| RD3-seed01 =
-| RD3-team01 = {{PDCFlag||avg=}}
+| RD3-seed01 = 6
+| RD3-team01 = {{PDCFlag|Michael van Gerwen|avg=}}
 | RD3-score01=
 | RD3-seed02 = 27
 | RD3-team02 = {{PDCFlag|Ryan Joyce|avg=}}
 | RD3-score02=
-| RD3-seed03 =
-| RD3-team03 = {{PDCFlag||avg=}}
+| RD3-seed03 = &nbsp;
+| RD3-team03 = {{PDCFlag|Max Hopp|avg=}}
 | RD3-score03=
-| RD3-seed04 =
-| RD3-team04 = {{PDCFlag||avg=}}
+| RD3-seed04 = &nbsp;
+| RD3-team04 = {{PDCFlag|Dave Chisnall|avg=}}
 | RD3-score04=
 
 | RD4-seed01 =
@@ -2151,7 +2151,7 @@ The three-dart average is the most cited statistic in darts matches as it gives 
 | style="background:#CCFFCC;" |'''Won'''
 |-
 |[[Luke Littler]]
-| rowspan=3 style="text-align:center" |1
+| rowspan=2 style="text-align:center" |1
 | style="text-align:center" |102.10
 |[[Christian Kist]]
 | style="background:#CCFFCC;" |'''Won'''
@@ -2161,7 +2161,14 @@ The three-dart average is the most cited statistic in darts matches as it gives 
 |Fred Krueger
 | style="background:#CCFFCC;" |'''Won'''
 |-
+|[[Max Hopp]]
+| style="text-align:center" |2
+| style="text-align:center" |100.64
+|[[Wessel Nijman]]
+| style="background:#CCFFCC;" |'''Won'''
+|-
 |[[Tom Sykes (darts player)|Tom Sykes]]
+| style="text-align:center" |1
 | style="text-align:center" |100.30
 |[[Ryan Searle (darts player)|Ryan Searle]]
 | style="background:#FFccCC;" |''Lost''
@@ -2193,11 +2200,11 @@ This table shows the number of players by country in the tournament. A total of 
 ! {{Nowrap|Semi-final}}
 ! Final
 |-
-| align="left" | {{Flag|England}} || 40 || 28 || 14 || 4 || 1 || 0 || 0
+| align="left" | {{Flag|England}} || 40 || 28 || 16 || 5 || 1 || 0 || 0
 |-
-| align="left" | {{Flag|Netherlands}} || 18 || 9 || 5 || 0 || 0 || 0 || 0
+| align="left" | {{Flag|Netherlands}} || 18 || 9 || 6 || 0 || 0 || 0 || 0
 |-
-| align="left" | {{Flag|Germany}} || 9 || 6 || 2 || 0 || 0 || 0 || 0
+| align="left" | {{Flag|Germany}} || 9 || 6 || 3 || 0 || 0 || 0 || 0
 |-
 | align="left" | {{Flag|Scotland}} || 5 || 2 || 2 || 0 || 0 || 0 || 0
 |-
