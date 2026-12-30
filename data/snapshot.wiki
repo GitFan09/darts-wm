@@ -12,7 +12,7 @@
 |winner          = 
 |prize_fund      = £5,000,000
 |winners_share   = £1,000,000
-|high_checkout   = {{ubl|'''170'''|[[Scott Williams (darts player)|Scott Williams]]|[[Chris Dobey]]|[[Jonny Clayton]]|[[Ricky Evans (darts player)|Ricky Evans]]|[[Martin Schindler]]|[[Rob Cross]] (×2)}}
+|high_checkout   = {{ubl|'''170'''|[[Scott Williams (darts player)|Scott Williams]]|[[Chris Dobey]]|[[Jonny Clayton]]|[[Ricky Evans (darts player)|Ricky Evans]]|[[Martin Schindler]]|[[Rob Cross]] (×2)|[[Daryl Gurney]]}}
 |prev            = [[2026 PDC World Darts Championship|2026]]
 |next            = [[2028 PDC World Darts Championship|2028]]
 |nine_dart=[[Martin Schindler]]}}
@@ -26,7 +26,7 @@ The tournament features a 128-player field, including 30 debutants. The top 32 p
 == Overview ==
 === Background ===
 [[File:Great Hall Alexandra Palace - geograph.org.uk - 41020.jpg|thumb|The tournament is being held in [[Alexandra Palace]]'s Great Hall ''(pictured in 2005)'' for the first time.]]
-The [[Professional Darts Corporation]] (PDC) was established under the World Darts Council name by the managers John Markovic, Tommy Cox and Dick Allix, along with the [[Darts world rankings|world's top 16 players]] in January 1992 as a separate body that [[Split in darts|broke away]] from the [[British Darts Organisation]] (BDO).<ref name=PDCHistory>{{cite web|title=PDC History|url=https://www.dartsworld.com/pdc-history/|work=Darts World|access-date=17 April 2026|url-status=dead|archive-url=https://web.archive.org/web/20191108184503/https://www.dartsworld.com/pdc-history/|archive-date=8 November 2019}}</ref> The [[1994 WDC World Darts Championship|inaugural edition]] of the [[PDC World Darts Championship]] was held from December 1993 to January 1994 at the [[Circus Tavern]] in [[Purfleet]], Essex, England. It was won by [[Dennis Priestley]], who defeated [[Phil Taylor (darts player)|Phil Taylor]] in the final on 2 January 1994.<ref>{{cite web |date=3 January 1994 |title=Darts: Priestley is supreme as No 1 rebel |url=https://www.independent.co.uk/sport/darts-priestley-is-supreme-as-no-1-rebel-1397713.html |website=The Independent |access-date=17 April 2026}}</ref><ref name="Ball"/> Taylor would go on to win the tournament 14 times, adding to his [[BDO World Darts Championship]] wins in [[1990 BDO World Darts Championship|1990]] and [[1992 BDO World Darts Championship|1992]] for a record total of 16 world titles, including eight in a row from 1995 to 2002.<ref>{{cite web |last=Mirza |first=Raz |date=23 December 2017 |title=Phil Taylor: The greatest darts player to have ever graced the oche |url=https://www.skysports.com/darts/news/12288/11167035/phil-taylor-the-greatest-darts-player-to-have-ever-graced-the-oche |website=Sky Sports |access-date=17 April 2026}}</ref><ref>{{cite web |date=20 November 2023 |title=Phil Taylor: 16-time world champion to retire at the end of 2024 |url=https://www.bbc.com/sport/darts/67480588 |website=BBC Sport |access-date=17 April 2026}}</ref> The PDC World Championship is one of two [[world championship]]s in the game of [[darts]]; the other being the [[WDF World Darts Championship]], which was first held in 2022 as the successor to the BDO event.<ref name="Ball">{{Cite web|url=https://www.balls.ie/other-sports/why-is-there-two-darts-world-championships-354404-354404|title="A Party Where All The Beautiful People Had Left"– The Story of How There Came To Be Two World Darts Championships|last=Neville|first=Connor|date=13 December 2016|publisher=Balls.ie|archive-url=https://web.archive.org/web/20171123041834/https://www.balls.ie/other-sports/why-is-there-two-darts-world-championships-354404-354404|archive-date=23 November 2017|url-status=live|access-date=17 April 2026}}</ref><ref>{{cite web |date=10 April 2022 |title=Neil Duff: Northern Ireland man wins WDF World Championship title |url=https://www.bbc.com/sport/darts/61062470 |website=BBC Sport |access-date=17 April 2026}}</ref>
+The [[Professional Darts Corporation]] (PDC) was established under the [[World Darts Council]] name by the managers John Markovic, Tommy Cox and Dick Allix, along with the [[Darts world rankings|world's top 16 players]] in January 1992 as a separate body that [[Split in darts|broke away]] from the [[British Darts Organisation]] (BDO).<ref name=PDCHistory>{{cite web|title=PDC History|url=https://www.dartsworld.com/pdc-history/|work=Darts World|access-date=17 April 2026|url-status=dead|archive-url=https://web.archive.org/web/20191108184503/https://www.dartsworld.com/pdc-history/|archive-date=8 November 2019}}</ref> The [[1994 WDC World Darts Championship|inaugural edition]] of the [[PDC World Darts Championship]] was held from December 1993 to January 1994 at the [[Circus Tavern]] in [[Purfleet]], Essex, England. It was won by [[Dennis Priestley]], who defeated [[Phil Taylor (darts player)|Phil Taylor]] in the final on 2 January 1994.<ref>{{cite web |date=3 January 1994 |title=Darts: Priestley is supreme as No 1 rebel |url=https://www.independent.co.uk/sport/darts-priestley-is-supreme-as-no-1-rebel-1397713.html |website=The Independent |access-date=17 April 2026}}</ref><ref name="Ball"/> Taylor would go on to win the tournament 14 times, adding to his [[BDO World Darts Championship]] wins in [[1990 BDO World Darts Championship|1990]] and [[1992 BDO World Darts Championship|1992]] for a record total of 16 world titles, including eight in a row from 1995 to 2002.<ref>{{cite web |last=Mirza |first=Raz |date=23 December 2017 |title=Phil Taylor: The greatest darts player to have ever graced the oche |url=https://www.skysports.com/darts/news/12288/11167035/phil-taylor-the-greatest-darts-player-to-have-ever-graced-the-oche |website=Sky Sports |access-date=17 April 2026}}</ref><ref>{{cite web |date=20 November 2023 |title=Phil Taylor: 16-time world champion to retire at the end of 2024 |url=https://www.bbc.com/sport/darts/67480588 |website=BBC Sport |access-date=17 April 2026}}</ref> The PDC World Championship is one of two [[world championship]]s in the game of [[darts]]; the other being the [[WDF World Darts Championship]], which was first held in 2022 as the successor to the BDO event.<ref name="Ball">{{Cite web|url=https://www.balls.ie/other-sports/why-is-there-two-darts-world-championships-354404-354404|title="A Party Where All The Beautiful People Had Left"– The Story of How There Came To Be Two World Darts Championships|last=Neville|first=Connor|date=13 December 2016|publisher=Balls.ie|archive-url=https://web.archive.org/web/20171123041834/https://www.balls.ie/other-sports/why-is-there-two-darts-world-championships-354404-354404|archive-date=23 November 2017|url-status=live|access-date=17 April 2026}}</ref><ref>{{cite web |date=10 April 2022 |title=Neil Duff: Northern Ireland man wins WDF World Championship title |url=https://www.bbc.com/sport/darts/61062470 |website=BBC Sport |access-date=17 April 2026}}</ref>
 
 The 2027 tournament is being held from 11 December 2026 to 3 January 2027 in London, England.<ref>{{cite web |date=6 August 2026 |title=World Darts Championship: 2026/27 dates confirmed for Alexandra Palace with Sunday final in Great Hall for first time |url=https://www.skysports.com/darts/news/12288/13570429/world-darts-championship-2026-27-dates-confirmed-for-alexandra-palace-with-sunday-final-in-great-hall-for-first-time |website=Sky Sports |access-date=9 August 2026}}</ref> It is the 34th edition of the event and the 20th to be held at [[Alexandra Palace]], which first served as host venue at the [[2008 PDC World Darts Championship|2008 World Championship]].<ref>{{cite web |title=PDC World Championship |url=https://mastercaller.com/tournaments/pdc-world-championship |website=Mastercaller |access-date=6 August 2026}}</ref><ref>{{cite web |date=3 April 2007 |title=Darts checks out of Essex |url=https://www.bbc.co.uk/essex/content/articles/2007/04/03/darts_circus_tavern_feature.shtml |website=BBC |access-date=17 April 2026}}</ref> The event is being hosted in Alexandra Palace's Great Hall for the first time after 19 years in the venue's West Hall;<ref>{{cite web |last=Byrne |first=Sean |date=4 December 2025 |title=Worlds to stay at Alexandra Palace until 2031 |url=https://www.bbc.com/sport/darts/articles/c2lvky9qrx8o |website=BBC Sport |access-date=17 April 2026}}</ref><ref>{{cite web |last=Gent |first=Oli |date=4 December 2025 |title=World Darts Championship to continue at Alexandra Palace until 2031 |url=https://www.standard.co.uk/sport/pdc-world-darts-championship-alexandra-palace-b1261143.html |website=The London Standard |access-date=17 April 2026}}</ref> the Great Hall was previously used for the [[News of the World Darts Championship]] from 1963 to 1976.<ref>{{cite web |last=Rabbett |first=Abigail |date=4 December 2025 |title=World Darts Championship to stay at Alexandra Palace until 2031 — with major expansion announced |url=https://www.londonworld.com/news/world-darts-championship-alexandra-palace-5429543 |website=LondonWorld |access-date=17 May 2026}}</ref> The move saw an increase in available tickets to 180,000, which were distributed through a ballot system.<ref name="Ballot">{{cite web |last=Simpson |first=Will |date=6 August 2026 |title=Paddy Power World Darts Championship tickets to be allocated by ballot for the first time |url=https://www.pdc.tv/news/2026/august/06/paddy-power-world-darts-championship-tickets-to-be-allocated-by-ballot-for-the-first-time/ |website=Professional Darts Corporation |access-date=6 August 2026}}</ref> Irish gambling company [[Paddy Power]] continued its sponsorship of the event, having agreed a renewal of their sponsorship until 2031.<ref>{{cite web |date=1 December 2025 |title=Paddy hits the bull with World Darts Championship deal |url=https://news.paddypower.com/darts/2025/12/01/paddy-power-six-yearworld-darts-championship/ |website=Paddy Power News |access-date=1 December 2025}}</ref>
 
@@ -234,7 +234,7 @@ The full list of qualifiers is shown below.<ref name="PDCField"/>
 {{seeds|9|2}} {{flagathlete|[[Nathan Aspinall]]|ENG}} ''(second round)''
 {{seeds|10|6}} '''{{flagathlete|[[Stephen Bunting]]|ENG}}'''
 {{seeds|11|8}} {{flagathlete|[[Wessel Nijman]]|NED}} ''(second round)''
-{{seeds|12|4}} '''{{flagathlete|[[Martin Schindler]]|GER}}'''
+{{seeds|12|4}} {{flagathlete|[[Martin Schindler]]|GER}} ''(fourth round)''
 {{seeds|13|3}} {{flagathlete|[[Josh Rock]]|NIR}} ''(first round)''
 {{seeds|14|7}} {{flagathlete|[[Ryan Searle (darts player)|Ryan Searle]]|ENG}} ''(second round)''
 {{seeds|15|5}} {{flagathlete|[[Danny Noppert]]|NED}} ''(second round)''
@@ -253,7 +253,7 @@ The full list of qualifiers is shown below.<ref name="PDCField"/>
 {{seeds|28|4}} '''{{flagathlete|[[Andrew Gilding]]|ENG}}'''
 {{seeds|29|3}} {{flagathlete|[[William O'Connor (darts player)|William O'Connor]]|IRL}} ''(second round)''
 {{seeds|30|7}} {{flagathlete|[[Niko Springer]]|GER}} ''(third round)''
-{{seeds|31|5}} '''{{flagathlete|[[Daryl Gurney]]|NIR}}'''
+{{seeds|31|5}} {{flagathlete|[[Daryl Gurney]]|NIR}} ''(fourth round)''
 {{seeds|32|1}} {{flagathlete|[[Joe Cullen (darts player)|Joe Cullen]]|ENG}} ''(second round)''
 {{seeds|33}} '''{{flagathlete|[[Dave Chisnall]]|ENG}}'''
 {{seeds|34}} {{PDCFlag|Ricardo Pietreczko}} ''(second round)''
@@ -315,7 +315,7 @@ The full list of qualifiers is shown below.<ref name="PDCField"/>
 * {{flagathlete|[[David Cameron (darts player)|David Cameron]]|CAN}} ''(first round)''
 * {{flagathlete|[[Kam Weng Cheng]]|MAC}} ''(first round)''
 * {{flagathlete|[[Derek Coulson]]|WAL}} ''(first round)''
-* '''{{flagathlete|[[Cam Crabtree]]|ENG}}'''
+* {{flagathlete|[[Cam Crabtree]]|ENG}} ''(fourth round)''
 * {{flagathlete|[[Mal Cuming]]|AUS}} ''(first round)''
 * {{flagathlete|[[Cor Dekker]]|NOR}} ''(fourth round)''
 * {{flagathlete|[[Jack Drayton]]|ENG}} ''(third round)''
@@ -394,9 +394,14 @@ Despite a 99.73 average and four checkouts over 100 from Keane Barry, Michael va
 
 ===Third round===
 [[File:Martin Schindler 2024 3.png|thumb|[[Martin Schindler]] ''(pictured in 2024)'' hit a [[nine-dart finish]] during his third-round win over [[Krzysztof Ratajski]].]]
-The third round (best of seven sets) is taking place from 27 to 29 December 2026.<ref name="PDC27">{{cite web |last=Gorton |first=Josh |date=27 December 2026 |title=Greaves & Schindler create history on record-breaking day at Ally Pally |url=https://www.pdc.tv/news/2026/december/27/greaves-schindler-create-history-record-breaking-day-ally-pally/ |website=Professional Darts Corporation |access-date=28 December 2026}}</ref> Luke Littler lost his first set of the tournament when dropping the opening set against Scott Williams, who won it with a 161 checkout. Littler bounced back to lead 3–1 and while Williams claimed the fifth set, Littler converted an 85 checkout in the deciding leg of the sixth set to win 4–2. "Definitely a good game between me and Scott—he pushed me all the way there and that's what Scott does," commented Littler after the match.<ref name="Sky27">{{cite web |last=Stafford |first=Ali |date=28 December 2026 |title=World Darts Championship: Luke Littler reaches fourth round after Beau Greaves' historic win and Martin Schindler's nine-darter |url=https://www.skysports.com/darts/news/13627847/world-darts-championship-luke-littler-reaches-fourth-round-after-beau-greaves-historic-win-and-martin-schindlers-nine-darter |website=Sky Sports |access-date=28 December 2026}}</ref> Jermaine Wattimena defeated Adam Gawlas 4–2 to reach the last 16 for the first time, while Cor Dekker upset 17th seed Kevin Doets in a 4–1 victory to progress to a tie with Littler in the next round.<ref name="PDC27"/> Rob Cross averaged 102.18 and hit 60 per cent of his attempts at double on his way to a 4–0 win over Callan Rydz, who averaged 100.98 himself.<ref>{{cite web |last=Drury |first=Sam |date=27 December 2026 |title=Greaves makes history with win to reach last 16 |url=https://www.bbc.com/sport/darts/articles/cvj665rwz70wo |website=BBC Sport |access-date=28 December 2026}}</ref> Martin Schindler hit a 164 finish in the opening set of his match with Krzysztof Ratajski, but Ratajski hit a 139 finish to go 1–0 ahead. With the pair level at 2–2, Schindler hit a nine-dart finish to take a 3–2 lead. It was the first nine-darter at Alexandra Palace in two years, the 17th in tournament history, and the first from a German player. He then completed a 4–2 victory with a 144 checkout. "My heart was pumping, I was so nervous and excited. It was a tough game. The 141 and the 144 [checkouts] to win the last two sets ... it is a very good and very nice feeling," said Schindler afterwards.<ref name="Sky27"/><ref>{{cite web |date=28 December 2026 |title=Dominant Luke Littler marches on as Beau Greaves makes World Darts Championship history |url=https://www.rte.ie/sport/darts/2026/1227/1604128-rampant-cross-gets-rid-of-rydz-in-rapid-quick-time/ |website=RTÉ Sport |access-date=28 December 2026}}</ref> Beau Greaves came back from 2–1 down to defeat Jack Drayton 4–2, winning eight of the last nine legs to become the first woman to reach the fourth round (last 16) of the tournament. "I can't describe the feeling of what it is when you come up here and win. To win these kind of games is crazy. I'm not one to big myself up but I did well there and I'm really chuffed," commented Greaves.<ref name="Beau27">{{cite web |last=Stafford |first=Ali |date=28 December 2026 |title=World Darts Championship: Beau Greaves continues 'mind-blowing' run and becomes first woman to reach fourth round at Alexandra Palace |url=https://www.skysports.com/darts/news/13627845/world-darts-championship-beau-greaves-continues-historic-run-and-becomes-first-woman-to-reach-fourth-round-at-alexandra-palace |website=Sky Sports |access-date=28 December 2026}}</ref> Three-time world champion and Sky Sports pundit [[John Part]] remarked that Greaves "displayed so much heart" and "looked better as the match went on". He added: "The length of a match won't bother Beau ever I think—I think there's a chance for Beau to go very deep."<ref name="Beau27"/>
+The third round (best of seven sets) took place from 27 to 29 December 2026.<ref name="PDC27">{{cite web |last=Gorton |first=Josh |date=27 December 2026 |title=Greaves & Schindler create history on record-breaking day at Ally Pally |url=https://www.pdc.tv/news/2026/december/27/greaves-schindler-create-history-record-breaking-day-ally-pally/ |website=Professional Darts Corporation |access-date=28 December 2026}}</ref><ref name="PDC29">{{cite web |last=Gorton |first=Josh |date=29 December 2026 |title=Littler and Cross set up blockbuster quarter-final clash |url=https://www.pdc.tv/news/2026/december/29/Littler-Cross-set-blockbuster-quarter-final-clash/ |website=Professional Darts Corporation |access-date=30 December 2026}}</ref> Luke Littler lost his first set of the tournament when dropping the opening set against Scott Williams, who won it with a 161 checkout. Littler bounced back to lead 3–1 and while Williams claimed the fifth set, Littler converted an 85 checkout in the deciding leg of the sixth set to win 4–2. "Definitely a good game between me and Scott—he pushed me all the way there and that's what Scott does," commented Littler after the match.<ref name="Sky27">{{cite web |last=Stafford |first=Ali |date=28 December 2026 |title=World Darts Championship: Luke Littler reaches fourth round after Beau Greaves' historic win and Martin Schindler's nine-darter |url=https://www.skysports.com/darts/news/13627847/world-darts-championship-luke-littler-reaches-fourth-round-after-beau-greaves-historic-win-and-martin-schindlers-nine-darter |website=Sky Sports |access-date=28 December 2026}}</ref> Jermaine Wattimena defeated Adam Gawlas 4–2 to reach the last 16 for the first time, while Cor Dekker upset 17th seed Kevin Doets in a 4–1 victory to progress to a tie with Littler in the next round.<ref name="PDC27"/> Rob Cross averaged 102.18 and hit 60 per cent of his attempts at double on his way to a 4–0 win over Callan Rydz, who averaged 100.98 himself.<ref>{{cite web |last=Drury |first=Sam |date=27 December 2026 |title=Greaves makes history with win to reach last 16 |url=https://www.bbc.com/sport/darts/articles/cvj665rwz70wo |website=BBC Sport |access-date=28 December 2026}}</ref> Martin Schindler hit a 164 finish in the opening set of his match with Krzysztof Ratajski, but Ratajski hit a 139 finish to go 1–0 ahead. With the pair level at 2–2, Schindler hit a nine-dart finish to take a 3–2 lead. It was the first nine-darter at Alexandra Palace in two years, the 17th in tournament history, and the first from a German player. He then completed a 4–2 victory with a 144 checkout. "My heart was pumping, I was so nervous and excited. It was a tough game. The 141 and the 144 [checkouts] to win the last two sets ... it is a very good and very nice feeling," said Schindler afterwards.<ref name="Sky27"/><ref>{{cite web |date=28 December 2026 |title=Dominant Luke Littler marches on as Beau Greaves makes World Darts Championship history |url=https://www.rte.ie/sport/darts/2026/1227/1604128-rampant-cross-gets-rid-of-rydz-in-rapid-quick-time/ |website=RTÉ Sport |access-date=28 December 2026}}</ref> Beau Greaves came back from 2–1 down to defeat Jack Drayton 4–2, winning eight of the last nine legs to become the first woman to reach the fourth round (last 16) of the tournament. "I can't describe the feeling of what it is when you come up here and win. To win these kind of games is crazy. I'm not one to big myself up but I did well there and I'm really chuffed," commented Greaves.<ref name="Beau27">{{cite web |last=Stafford |first=Ali |date=28 December 2026 |title=World Darts Championship: Beau Greaves continues 'mind-blowing' run and becomes first woman to reach fourth round at Alexandra Palace |url=https://www.skysports.com/darts/news/13627845/world-darts-championship-beau-greaves-continues-historic-run-and-becomes-first-woman-to-reach-fourth-round-at-alexandra-palace |website=Sky Sports |access-date=28 December 2026}}</ref> Three-time world champion and Sky Sports pundit [[John Part]] remarked that Greaves "displayed so much heart" and "looked better as the match went on". He added: "The length of a match won't bother Beau ever I think—I think there's a chance for Beau to go very deep."<ref name="Beau27"/>
 
 Gian van Veen established a 3–1 lead against Daryl Gurney; however, missed doubles from Van Veen—28 in total—allowed his Northern Irish opponent back into the match. Gurney hit checkouts of 164, 104 and 110 as he won nine of the last 10 legs to secure a 4–3 comeback victory. "I just never give up sometimes," remarked Gurney, who admitted that he thought he was going to get "absolutely hammered" by second seed Van Veen.<ref name="BBC28">{{cite web |last1=Matthews |first1=Callum |last2=Drury |first2=Sam |date=28 December 2026 |title=Second seed Van Veen out after superb Gurney comeback |url=https://www.bbc.com/sport/darts/articles/crwyywd0p0d7o |website=BBC Sport |access-date=29 December 2026}}</ref> Alan Soutar progressed to the last 16 for the third time in his career by beating 30th seed Niko Springer 4–1, averaging 99.41 in the process. Andrew Gilding defeated Archie Self 4–2 to end the 17-year-old's run and earn his first fourth-round appearance. In a rematch of their quarter-final meeting the previous year, Justin Hood won the opening set against Gary Anderson, but the two-time world champion claimed the next 12 legs in a row for a 4–1 win. Anderson hit his first eight darts at double and only missed two attempts during the match, while also averaging 103.23.<ref>{{cite web |last=Stafford |first=Ali |date=28 December 2026 |title=World Darts Championship: Archie Self sees debut ended by Andrew Gilding as Gary Anderson eases into last 16 at Alexandra Palace |url=https://www.skysports.com/darts/news/13628042/world-darts-championship-archie-self-sees-debut-ended-by-andrew-gilding-as-gary-anderson-eases-into-last-16-at-alexandra-palace |website=Sky Sports |access-date=29 December 2026}}</ref> Similarly, Ross Smith dropped the first set of his match with Niels Zonneveld before claiming the next four in a 4–1 victory. Smith, who averaged 102.92, said his last few World Championship appearances "haven't been great" and highlighted his strong 2026 as he advanced to the fourth round for the first time.<ref>{{cite web |last=Prenderville |first=Paul |date=28 December 2026 |title=Gurney stuns Van Veen as Humphries & Anderson motor on |url=https://www.pdc.tv/news/2026/december/28/Gurney-stuns-Van-Veen-as-Humphries---Anderson-motor-on/ |website=Professional Darts Corporation |access-date=29 December 2026}}</ref> Luke Humphries averaged 102.32 in a 4–0 victory over Ritchie Edhouse. "I am getting gradually better. I do feel like my game is in a decent place. If I can put sets together more, I am definitely a target for players in this tournament," commented Humphries afterwards.<ref name="BBC28"/>
+
+After going 3–0 down, Michael van Gerwen won the next two sets to reduce the deficit to 3–2 against Ryan Joyce, but Joyce then claimed the following set to triumph 4–2. Sixth seed Van Gerwen, who averaged just under 90, suffered his earliest World Championship defeat in 15 years, and also dropped outside the top 16 in the PDC World Rankings.<ref name="BBC29">{{cite web |last=Higham |first=Paul |date=29 December 2026 |title=Cross ends Greaves' dream run as Littler marches on |url=https://www.bbc.com/sport/darts/articles/c9zrrnp8zl7yo |website=BBC Sport |access-date=30 December 2026}}</ref> Speaking afterwards, Joyce stated that he "felt the pressure" as his level dipped and that Van Gerwen "didn't play well".<ref>{{cite web |last=Stafford |first=Ali |date=30 December 2026 |title=World Darts Championship: Rob Cross ends Beau Greaves' historic run and sets up Luke Littler quarter-final at Alexandra Palace |url=https://www.skysports.com/darts/news/13628352/world-darts-championship-rob-cross-ends-beau-greaves-historic-run-and-sets-up-luke-littler-quarter-final-at-alexandra-palace |website=Sky Sports |access-date=30 December 2026}}</ref> Cam Crabtree and Dave Chisnall advanced to the next round with 4–2 wins over Man Lok Leung and Max Hopp, respectively. Stephen Bunting defeated Raymond van Barneveld 4–1 to become the fifth player from the world's top 16 to reach the last 16, with the other 11 out of the tournament.<ref name="BBC29"/>
+
+===Fourth round===
+The fourth round (best of seven sets) is taking place from 29 to 30 December.<ref name="PDC29"/> Rob Cross hit two 170 checkouts and won 10 legs in a row as he took a 3–0 lead against Beau Greaves. Greaves claimed the following two sets to establish a potential comeback, but Cross won the next three legs to prevail 4–2 and advance to the quarter-finals, finishing the match with an average of 103.48.<ref>{{cite web |date=29 December 2026 |title=Beau Greaves unable to conjure another world darts miracle in defeat by Rob Cross |url=https://www.theguardian.com/sport/2026/dec/29/beau-greaves-rob-cross-luke-littler-cor-dekker-world-darts-championship |website=The Guardian |access-date=30 December 2026 |agency=Press Association}}</ref> The 2018 world champion credited Greaves as the "best women's player of our era" and said she would "do some real damage in the future". He added: "I'm here to win. My preparation has gone well and I'm enjoying the game, so I'm looking forward to New Year's Day."<ref name="PDC29"/> Luke Littler and Cor Dekker shared the opening two sets of their match before the defending champion claimed the next three to defeat Dekker 4–1 with a 103.46 average.<ref name="BBC29"/><ref name="Littler29">{{cite web |last=Chiu |first=Nigel |date=30 December 2026 |title=Luke Littler explains fiery moments in World Darts Championship win over Cor Dekker in fourth round |url=https://www.skysports.com/darts/news/13628560/luke-littler-explains-fiery-moments-in-world-darts-championship-win-over-cor-dekker-in-fourth-round |website=Sky Sports |access-date=30 December 2026}}</ref> Explaining his animated celebration amidst a hostile Alexandra Palace crowd, Littler said he was reacting to himself instead of reacting to the fans as he believed he was not playing well in the early stages of the match. He later called the match "my best performance" of the tournament and hoped to get "a bit better" going forward.<ref name="Littler29"/>
 
 ==Schedule==
 The tournament is scheduled to be played over 36 sessions across 20 days, from 11 December 2026 to the final on 3 January 2027.<ref name="Schedule27">{{cite web |title=World Championship FAQs |url=https://www.pdc.tv/wcfaq |website=[[Professional Darts Corporation]] |access-date=22 November 2026}}</ref> All times are given in [[Greenwich Mean Time|GMT]]. The figures beside players' names indicate their [[three-dart average]] in the match, and match winners are shown in bold.
@@ -1097,11 +1102,11 @@ The tournament is scheduled to be played over 36 sessions across 20 days, from 1
 ! width="3%" | Set 6
 ! width="3%" | Set 7
 |-
-| '''115''' || rowspan="3" | 4 || {{PDCFlag|Alan Soutar|avg=}} ||  || {{PDCFlag|Cam Crabtree|avg=}} ||  ||  ||  ||  ||  ||  || 
+| '''115''' || rowspan="3" | 4 || {{PDCFlag|Alan Soutar|avg=91.04|b=1}} || {{dart score|4|3}} || {{PDCFlag|Cam Crabtree|avg=96.92}} || {{dart score|1|3}} || {{dart score|3|2}} || {{dart score|0|3}} || {{dart score|0|3}} || {{dart score|3|1}} || {{dart score|3|2}} || {{dart score|3|1}}
 |-
-| '''116''' || {{PDCFlag|Andrew Gilding|avg=}} ||  || {{PDCFlag|Martin Schindler|avg=}} ||  ||  ||  ||  ||  ||  || 
+| '''116''' || {{PDCFlag|Andrew Gilding|avg=92.92|b=1}} || {{dart score|4|3}} || {{PDCFlag|Martin Schindler|avg=94.82}} || {{dart score|2|3}} || {{dart score|3|0}} || {{dart score|0|3}} || {{dart score|3|1}} || {{dart score|3|1}} || {{dart score|2|3}} || {{dart score|3|0}}
 |-
-| '''117''' || {{PDCFlag|Daryl Gurney|avg=}} ||  || {{PDCFlag|Gary Anderson|avg=}} ||  ||  ||  ||  ||  ||  || 
+| '''117''' || {{PDCFlag|Daryl Gurney|avg=93.98}} || {{dart score|0|4}} || {{PDCFlag|Gary Anderson|avg=100.82|b=1}} || {{dart score|0|3}} || {{dart score|2|3}} || {{dart score|0|3}} || {{dart score|1|3}} || colspan=3{{n/a}}
 |}
 {| class="wikitable" style="text-align: center;"
 |+ '''Evening session (19:00 [[Greenwich Mean Time|GMT]])'''
@@ -1243,17 +1248,17 @@ Numbers to the left of a player's name indicate the 32 seeded players for the to
 | RD1-seed3  = 
 | RD1-team3  = {{PDCFlag||avg=}}
 | RD1-score3 = 
-| RD1-seed4  = 
-| RD1-team4  = {{PDCFlag||avg=}}
+| RD1-seed4  = 28
+| RD1-team4  = {{PDCFlag|Andrew Gilding|avg=}}
 | RD1-score4 = 
-| RD1-seed5  = 
-| RD1-team5  = {{PDCFlag||avg=}}
+| RD1-seed5  = 18
+| RD1-team5  = {{PDCFlag|Gary Anderson|avg=}}
 | RD1-score5 = 
 | RD1-seed6  = 
 | RD1-team6  = {{PDCFlag|flag=ENG|avg=}}
 | RD1-score6 = 
-| RD1-seed7  = 
-| RD1-team7  = {{PDCFlag||avg=}}
+| RD1-seed7  = &nbsp;
+| RD1-team7  = {{PDCFlag|Alan Soutar|avg=}}
 | RD1-score7 = 
 | RD1-seed8  = 
 | RD1-team8  = {{PDCFlag|flag=ENG|avg=}}
@@ -1693,11 +1698,11 @@ Numbers to the left of a player's name indicate the 32 seeded players for the to
 | RD3-score04= 2
 
 | RD4-seed01 = 28
-| RD4-team01 = {{PDCFlag|Andrew Gilding|avg=}}
-| RD4-score01=
+| RD4-team01 = {{PDCFlag|Andrew Gilding|avg=92.92}}
+| RD4-score01= 4
 | RD4-seed02 = 12
-| RD4-team02 = {{PDCFlag|Martin Schindler|avg=}}
-| RD4-score02=
+| RD4-team02 = {{PDCFlag|Martin Schindler|avg=94.82}}
+| RD4-score02= 3
 }}
 
 ===Third quarter===
@@ -1799,11 +1804,11 @@ Numbers to the left of a player's name indicate the 32 seeded players for the to
 | RD3-score04= 4
 
 | RD4-seed01 = 31
-| RD4-team01 = {{PDCFlag|Daryl Gurney|avg=}}
-| RD4-score01=
+| RD4-team01 = {{PDCFlag|Daryl Gurney|avg=93.98}}
+| RD4-score01= 0
 | RD4-seed02 = 18
-| RD4-team02 = {{PDCFlag|Gary Anderson|avg=}}
-| RD4-score02=
+| RD4-team02 = {{PDCFlag|Gary Anderson|avg=100.82}}
+| RD4-score02= 4
 }}
 
 ====Section 6====
@@ -1995,7 +2000,7 @@ Numbers to the left of a player's name indicate the 32 seeded players for the to
 | RD2-team08 = {{PDCFlag|Man Lok Leung|avg=92.84}}
 | RD2-score08= 3
 
-| RD3-seed01 =
+| RD3-seed01 = &nbsp;
 | RD3-team01 = {{PDCFlag|Alan Soutar|avg=99.41}}
 | RD3-score01= 4
 | RD3-seed02 = 30
@@ -2008,12 +2013,12 @@ Numbers to the left of a player's name indicate the 32 seeded players for the to
 | RD3-team04 = {{PDCFlag|Man Lok Leung|avg=88.53}}
 | RD3-score04= 2
 
-| RD4-seed01 =
-| RD4-team01 = {{PDCFlag|Alan Soutar|avg=}}
-| RD4-score01=
+| RD4-seed01 = &nbsp;
+| RD4-team01 = {{PDCFlag|Alan Soutar|avg=91.04}}
+| RD4-score01= 4
 | RD4-seed02 = Q
-| RD4-team02 = {{PDCFlag|Cam Crabtree|avg=}}
-| RD4-score02=
+| RD4-team02 = {{PDCFlag|Cam Crabtree|avg=96.92}}
+| RD4-score02= 3
 }}
 
 ====Section 8====
@@ -2222,6 +2227,12 @@ The three-dart average is the most cited statistic in darts matches as it gives 
 |Fred Krueger
 | style="background:#CCFFCC;" |'''Won'''
 |-
+|Gary Anderson (2)
+| style="text-align:center" |4
+| style="text-align:center" |100.82
+|[[Daryl Gurney]]
+| style="background:#CCFFCC;" |'''Won'''
+|-
 |[[Max Hopp]]
 | style="text-align:center" |2
 | style="text-align:center" |100.64
@@ -2261,13 +2272,13 @@ This table shows the number of players by country in the tournament. A total of 
 ! {{Nowrap|Semi-final}}
 ! Final
 |-
-| align="left" | {{Flag|England}} || 40 || 28 || 16 || 10 || 4 || 1 || 0
+| align="left" | {{Flag|England}} || 40 || 28 || 16 || 10 || 5 || 1 || 0
 |-
 | align="left" | {{Flag|Netherlands}} || 18 || 9 || 6 || 1 || 0 || 0 || 0
 |-
 | align="left" | {{Flag|Germany}} || 9 || 6 || 3 || 1 || 0 || 0 || 0
 |-
-| align="left" | {{Flag|Scotland}} || 5 || 2 || 2 || 2 || 0 || 0 || 0
+| align="left" | {{Flag|Scotland}} || 5 || 2 || 2 || 2 || 2 || 0 || 0
 |-
 | align="left" | {{Flag|Australia}} || 4 || 2 || 0 || 0 || 0 || 0 || 0
 |-
