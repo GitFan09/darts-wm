@@ -12,7 +12,7 @@
 |winner          = 
 |prize_fund      = £5,000,000
 |winners_share   = £1,000,000
-|high_checkout   = {{ubl|'''170'''|[[Scott Williams (darts player)|Scott Williams]]|[[Chris Dobey]]|[[Jonny Clayton]]|[[Ricky Evans (darts player)|Ricky Evans]]|[[Martin Schindler]]|[[Rob Cross]] (×2)|[[Daryl Gurney]]}}
+|high_checkout   = {{ubl|'''170'''|[[Scott Williams (darts player)|Scott Williams]]|[[Chris Dobey]]|[[Jonny Clayton]]|[[Ricky Evans (darts player)|Ricky Evans]]|[[Martin Schindler]]|[[Rob Cross]] (×2)|[[Daryl Gurney]]|[[Ross Smith (darts player)|Ross Smith]]}}
 |prev            = [[2026 PDC World Darts Championship|2026]]
 |next            = [[2028 PDC World Darts Championship|2028]]
 |nine_dart=[[Martin Schindler]]}}
@@ -232,7 +232,7 @@ The full list of qualifiers is shown below.<ref name="PDCField"/>
 {{seeds|7|6}} '''{{flagathlete|[[Ross Smith (darts player)|Ross Smith]]|ENG}}'''
 {{seeds|8|2}} {{flagathlete|[[James Wade]]|ENG}} ''(first round)''
 {{seeds|9|2}} {{flagathlete|[[Nathan Aspinall]]|ENG}} ''(second round)''
-{{seeds|10|6}} '''{{flagathlete|[[Stephen Bunting]]|ENG}}'''
+{{seeds|10|6}} {{flagathlete|[[Stephen Bunting]]|ENG}} ''(fourth round)''
 {{seeds|11|8}} {{flagathlete|[[Wessel Nijman]]|NED}} ''(second round)''
 {{seeds|12|4}} {{flagathlete|[[Martin Schindler]]|GER}} ''(fourth round)''
 {{seeds|13|3}} {{flagathlete|[[Josh Rock]]|NIR}} ''(first round)''
@@ -242,7 +242,7 @@ The full list of qualifiers is shown below.<ref name="PDCField"/>
 {{seeds|17|1}} {{flagathlete|[[Kevin Doets]]|NED}} ''(third round)''
 {{seeds|18|5}} '''{{flagathlete|[[Gary Anderson (darts player)|Gary Anderson]]|SCO}}'''
 {{seeds|19|7}} {{flagathlete|[[Luke Woodhouse]]|ENG}} ''(second round)''
-{{seeds|20|3}} '''{{flagathlete|[[Jermaine Wattimena]]|NED}}'''
+{{seeds|20|3}} {{flagathlete|[[Jermaine Wattimena]]|NED}} ''(fourth round)''
 {{seeds|21|4}} {{flagathlete|[[Krzysztof Ratajski]]|POL}} ''(third round)''
 {{seeds|22|8}} {{flagathlete|[[Damon Heta]]|AUS}} ''(second round)''
 {{seeds|23|6}} {{flagathlete|[[Dirk van Duijvenbode]]|NED}} ''(second round)''
@@ -255,7 +255,7 @@ The full list of qualifiers is shown below.<ref name="PDCField"/>
 {{seeds|30|7}} {{flagathlete|[[Niko Springer]]|GER}} ''(third round)''
 {{seeds|31|5}} {{flagathlete|[[Daryl Gurney]]|NIR}} ''(fourth round)''
 {{seeds|32|1}} {{flagathlete|[[Joe Cullen (darts player)|Joe Cullen]]|ENG}} ''(second round)''
-{{seeds|33}} '''{{flagathlete|[[Dave Chisnall]]|ENG}}'''
+{{seeds|33}} {{flagathlete|[[Dave Chisnall]]|ENG}} ''(fourth round)''
 {{seeds|34}} {{PDCFlag|Ricardo Pietreczko}} ''(second round)''
 {{seeds|35}} {{flagathlete|[[Mike De Decker]]|BEL}} ''(first round)''
 {{seeds|36}} {{flagathlete|[[Peter Wright (darts player)|Peter Wright]]|SCO}} ''(first round)''
@@ -1123,11 +1123,11 @@ The tournament is scheduled to be played over 36 sessions across 20 days, from 1
 ! width="3%" | Set 6
 ! width="3%" | Set 7
 |-
-| '''118''' || rowspan="3" | 4 || {{PDCFlag|Ross Smith|avg=}} ||  || {{PDCFlag|Stephen Bunting|avg=}} ||  ||  ||  ||  ||  ||  || 
+| '''118''' || rowspan="3" | 4 || {{PDCFlag|Ross Smith|avg=95.08|b=1}} || {{dart score|4|2}} || {{PDCFlag|Stephen Bunting|avg=95.38}} || {{dart score|1|3}} || {{dart score|3|1}} || {{dart score|1|3}} || {{dart score|3|0}} || {{dart score|3|1}} || {{dart score|3|2}} || {{n/a}}
 |-
-| '''119''' || {{PDCFlag|Luke Humphries|avg=}} ||  || {{PDCFlag|Jermaine Wattimena|avg=}} ||  ||  ||  ||  ||  ||  || 
+| '''119''' || {{PDCFlag|Luke Humphries|avg=100.88|b=1}} || {{dart score|4|1}} || {{PDCFlag|Jermaine Wattimena|avg=91.54}} || {{dart score|3|0}} || {{dart score|1|3}} || {{dart score|3|1}} || {{dart score|3|1}} || {{dart score|3|1}} || colspan=2 {{n/a}}  
 |-
-| '''120''' || {{PDCFlag|Ryan Joyce|avg=}} ||  || {{PDCFlag|Dave Chisnall|avg=}} ||  ||  ||  ||  ||  ||  || 
+| '''120''' || {{PDCFlag|Ryan Joyce|avg=94.66|b=1}} || {{dart score|4|3}} || {{PDCFlag|Dave Chisnall|avg=92.20}} || {{dart score|3|0}} || {{dart score|3|1}} || {{dart score|3|1}} || {{dart score|1|3}} || {{dart score|1|3}} || {{dart score|1|3}} || {{dart score|5|3}}
 |}
 {{hidden end}}
 
@@ -1149,9 +1149,9 @@ The tournament is scheduled to be played over 36 sessions across 20 days, from 1
 ! width="3%" | Set 8
 ! width="3%" | Set 9
 |-
-| '''121''' || rowspan="2" | QF || style="text-align:center;" |  ||  || style="text-align:center;" |  ||  ||  ||  ||  ||  ||  ||  ||  || 
+| '''121''' || rowspan="2" | QF || style="text-align:center;" | {{PDCFlag|Alan Soutar|avg=}} ||  || style="text-align:center;" | {{PDCFlag|Ryan Joyce|avg=}} ||  ||  ||  ||  ||  ||  ||  ||  || 
 |-
-| '''122''' || style="text-align:center;" |  ||  || style="text-align:center;" |  ||  ||  ||  ||  ||  ||  ||  ||  || 
+| '''122''' || style="text-align:center;" | {{PDCFlag|Gary Anderson|avg=}} ||  || style="text-align:center;" | {{PDCFlag|Ross Smith|avg=}} ||  ||  ||  ||  ||  ||  ||  ||  || 
 |}
 {| class="wikitable" style="text-align: center;"
 |+ '''Evening session (19:00 [[Greenwich Mean Time|GMT]])'''
@@ -1170,9 +1170,9 @@ The tournament is scheduled to be played over 36 sessions across 20 days, from 1
 ! width="3%" | Set 8
 ! width="3%" | Set 9
 |-
-| '''123''' || rowspan="2" | QF || style="text-align:center;" |  ||  || style="text-align:center;" |  ||  ||  ||  ||  ||  ||  ||  ||  || 
+| '''123''' || rowspan="2" | QF || style="text-align:center;" | {{PDCFlag|Luke Humphries|avg=}} ||  || style="text-align:center;" | {{PDCFlag|Andrew Gilding|avg=}} ||  ||  ||  ||  ||  ||  ||  ||  || 
 |-
-| '''124''' || style="text-align:center;" |  ||  || style="text-align:center;" |  ||  ||  ||  ||  ||  ||  ||  ||  || 
+| '''124''' || style="text-align:center;" | {{PDCFlag|Luke Littler|avg=}} ||  || style="text-align:center;" | {{PDCFlag|Rob Cross|avg=}} ||  ||  ||  ||  ||  ||  ||  ||  || 
 |}
 {{hidden end}}
 
@@ -1235,9 +1235,9 @@ Numbers to the left of a player's name indicate the 32 seeded players for the to
 
 ===Finals===
 {{8TeamBracket
-| RD1='''Quarter-finals'''<br>''(best of 9 sets)''<br>1 January
-| RD2='''Semi-finals'''<br>''(best of 11 sets)''<br>2 January
-| RD3='''Final'''<br>''(best of 13 sets)''<br>3 January
+| RD1={{nowrap|1='''Quarter-finals'''<br>''(best of 9 sets)''<br>1 January}}
+| RD2={{nowrap|1='''Semi-finals'''<br>''(best of 11 sets)''<br>2 January}}
+| RD3={{nowrap|1='''Final'''<br>''(best of 13 sets)''<br>3 January}}
 | team-width  = 250
 | RD1-seed1  = 1
 | RD1-team1  = {{PDCFlag|Luke Littler|avg=}}
@@ -1245,8 +1245,8 @@ Numbers to the left of a player's name indicate the 32 seeded players for the to
 | RD1-seed2  = 24
 | RD1-team2  = {{PDCFlag|Rob Cross|avg=}}
 | RD1-score2 = 
-| RD1-seed3  = 
-| RD1-team3  = {{PDCFlag||avg=}}
+| RD1-seed3  = 4
+| RD1-team3  = {{PDCFlag|Luke Humphries|avg=}}
 | RD1-score3 = 
 | RD1-seed4  = 28
 | RD1-team4  = {{PDCFlag|Andrew Gilding|avg=}}
@@ -1254,21 +1254,21 @@ Numbers to the left of a player's name indicate the 32 seeded players for the to
 | RD1-seed5  = 18
 | RD1-team5  = {{PDCFlag|Gary Anderson|avg=}}
 | RD1-score5 = 
-| RD1-seed6  = 
-| RD1-team6  = {{PDCFlag|flag=ENG|avg=}}
+| RD1-seed6  = 7
+| RD1-team6  = {{PDCFlag|Ross Smith|avg=}}
 | RD1-score6 = 
 | RD1-seed7  = &nbsp;
 | RD1-team7  = {{PDCFlag|Alan Soutar|avg=}}
 | RD1-score7 = 
-| RD1-seed8  = 
-| RD1-team8  = {{PDCFlag|flag=ENG|avg=}}
+| RD1-seed8  = 27
+| RD1-team8  = {{PDCFlag|Ryan Joyce|avg=}}
 | RD1-score8 = 
 
 | RD2-seed1  = 
 | RD2-team1  = {{PDCFlag|flag=ENG|avg=}}
 | RD2-score1 = 
 | RD2-seed2  = 
-| RD2-team2  = {{PDCFlag||avg=}}
+| RD2-team2  = {{PDCFlag|flag=ENG|avg=}}
 | RD2-score2= 
 | RD2-seed3  = 
 | RD2-team3  = {{PDCFlag||avg=}}
@@ -1278,7 +1278,7 @@ Numbers to the left of a player's name indicate the 32 seeded players for the to
 | RD2-score4 = 
 
 | RD3-seed1  = 
-| RD3-team1  = {{PDCFlag||avg=}}
+| RD3-team1  = {{PDCFlag|flag=ENG|avg=}}
 | RD3-score1 = 
 | RD3-seed2  = 
 | RD3-team2  = {{PDCFlag||avg=}}
@@ -1594,11 +1594,11 @@ Numbers to the left of a player's name indicate the 32 seeded players for the to
 | RD3-score04= 4
 
 | RD4-seed01 = 4
-| RD4-team01 = {{PDCFlag|Luke Humphries|avg=}}
-| RD4-score01=
+| RD4-team01 = {{PDCFlag|Luke Humphries|avg=100.88}}
+| RD4-score01= 4
 | RD4-seed02 = 20
-| RD4-team02 = {{PDCFlag|Jermaine Wattimena|avg=}}
-| RD4-score02=
+| RD4-team02 = {{PDCFlag|Jermaine Wattimena|avg=91.54}}
+| RD4-score02= 1
 }}
 
 ====Section 4====
@@ -1908,11 +1908,11 @@ Numbers to the left of a player's name indicate the 32 seeded players for the to
 | RD3-score04= 1
 
 | RD4-seed01 = 7
-| RD4-team01 = {{PDCFlag|Ross Smith|avg=}}
-| RD4-score01=
+| RD4-team01 = {{PDCFlag|Ross Smith|avg=95.08}}
+| RD4-score01= 4
 | RD4-seed02 = 10
-| RD4-team02 = {{PDCFlag|Stephen Bunting|avg=}}
-| RD4-score02=
+| RD4-team02 = {{PDCFlag|Stephen Bunting|avg=95.38}}
+| RD4-score02= 2
 }}
 
 ===Fourth quarter===
@@ -2118,11 +2118,11 @@ Numbers to the left of a player's name indicate the 32 seeded players for the to
 | RD3-score04= 4
 
 | RD4-seed01 = 27
-| RD4-team01 = {{PDCFlag|Ryan Joyce|avg=}}
-| RD4-score01=
+| RD4-team01 = {{PDCFlag|Ryan Joyce|avg=94.66}}
+| RD4-score01= 4
 | RD4-seed02 = &nbsp;
-| RD4-team02 = {{PDCFlag|Dave Chisnall|avg=}}
-| RD4-score02=
+| RD4-team02 = {{PDCFlag|Dave Chisnall|avg=92.20}}
+| RD4-score02= 3
 }}
 
 == Tournament statistics ==
@@ -2227,8 +2227,13 @@ The three-dart average is the most cited statistic in darts matches as it gives 
 |Fred Krueger
 | style="background:#CCFFCC;" |'''Won'''
 |-
+|Luke Humphries (2)
+| rowspan=2 style="text-align:center" |4
+| style="text-align:center" |100.88
+| [[Jermaine Wattimena]]
+| style="background:#CCFFCC;" |'''Won'''
+|-
 |Gary Anderson (2)
-| style="text-align:center" |4
 | style="text-align:center" |100.82
 |[[Daryl Gurney]]
 | style="background:#CCFFCC;" |'''Won'''
@@ -2272,7 +2277,7 @@ This table shows the number of players by country in the tournament. A total of 
 ! {{Nowrap|Semi-final}}
 ! Final
 |-
-| align="left" | {{Flag|England}} || 40 || 28 || 16 || 10 || 5 || 1 || 0
+| align="left" | {{Flag|England}} || 40 || 28 || 16 || 10 || 6 || 2 || 1
 |-
 | align="left" | {{Flag|Netherlands}} || 18 || 9 || 6 || 1 || 0 || 0 || 0
 |-
